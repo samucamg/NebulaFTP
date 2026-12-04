@@ -44,7 +44,7 @@
 
 ## ☁️ 1. Your personal cloud (My Drive)
 
-<img src="https://cdn.inglescurso.org/file/1tIJ2XQIsLIkerygDAeWrKRIzqJQywCrs/nebula-drive-print-meu-drive.png" alt="My Drive" width="100%">
+<img src="img/nebula-drive/meu-drive.webp" alt="My Drive" width="100%">
 
 Everything you expect from a modern cloud, with room to spare:
 
@@ -59,7 +59,7 @@ Everything you expect from a modern cloud, with room to spare:
 
 ## 🎬 2. Home cinema: movies and series
 
-<img src="https://cdn.inglescurso.org/file/1hNoblJw-DtPJSNEO-GfrPvwFWMUPBXsb/nebula-drive-print-filmes.png" alt="Movie library" width="100%">
+<img src="img/nebula-drive/filmes.webp" alt="Movie library" width="100%">
 
 Your video folders become a streaming platform:
 
@@ -69,7 +69,7 @@ Your video folders become a streaming platform:
 - ⏯️ **Continue watching:** stopped on your phone? Continue on the TV or computer, from the exact second you left. When an episode ends, it suggests the next one.
 - 🗂️ **Separate libraries:** Dubbed Movies, Subtitled Movies, Dubbed Series, Subtitled Series and more.
 
-<img src="https://cdn.inglescurso.org/file/1oXFOiBdiWOut8Qmib4-SOVdolX6SB0h-/nebula-drive-print-serie.png" alt="Series with seasons" width="100%">
+<img src="img/nebula-drive/serie.webp" alt="Series with seasons" width="100%">
 
 ---
 
@@ -84,7 +84,7 @@ Your video folders become a streaming platform:
 
 ## 📚 4. Books, comics and audiobooks
 
-<img src="https://cdn.inglescurso.org/file/1JqSNpt6izwCKKART8czPnOky--ZnLoPa/nebula-drive-print-livros.png" alt="Book library" width="100%">
+<img src="img/nebula-drive/livros.webp" alt="Book library" width="100%">
 
 - 📖 **Opens everything in the browser:** e-books (EPUB, MOBI, Kindle, PDF, FB2, TXT) and comics and manga (CBZ, CBR), with nothing to install.
 - 🎧 **Turns into an audiobook with one click:** natural voices read the book to you. The sentence being read is highlighted and **the page turns by itself**.
@@ -93,7 +93,7 @@ Your video folders become a streaming platform:
 - 🖍️ **Study inside the book:** table of contents, text search, colored highlights with notes and bookmarks.
 - 🔖 **Continue reading:** open the book on any device and return to the exact page where you stopped.
 
-<img src="https://cdn.inglescurso.org/file/1CsUvjgGvBGhGteDkVBHScDQsRD9epxD-/nebula-drive-print-leitor-voz.png" alt="Book and document reader" width="100%">
+<img src="img/nebula-drive/leitor.webp" alt="Book and document reader" width="100%">
 
 ---
 
@@ -107,7 +107,7 @@ Your video folders become a streaming platform:
 
 ## 📝 6. Online Office
 
-<img src="https://cdn.inglescurso.org/file/19mwQ8mZ2z3jpCA53Xh4ob8IgfelI73Se/nebula-drive-print-office.png" alt="Online Office" width="100%">
+<img src="img/nebula-drive/office.webp" alt="Online Office" width="100%">
 
 - ➕ **Create from the "+ New" button** a blank document, spreadsheet or presentation.
 - ✏️ **Edit in the browser** Word, Excel and PowerPoint files, with full formatting — no Office installed.
@@ -117,7 +117,7 @@ Your video folders become a streaming platform:
 
 ## 🔗 7. Share with family, friends and clients
 
-<img src="https://cdn.inglescurso.org/file/1DEEiowlq5aUEd3wb6XFT4ezOvSuEZMzD/nebula-drive-print-compartilhar.png" alt="Sharing" width="100%">
+<img src="img/nebula-drive/compartilhar.webp" alt="Sharing" width="100%">
 
 - 👥 **Share with people or groups** (Family, Clients, Students...). Anyone without an account gets an invite.
 - 🔐 **You choose what each person can do:**
@@ -132,7 +132,7 @@ Your video folders become a streaming platform:
 
 ## 📥 8. Bring everything from Google Drive
 
-<img src="https://cdn.inglescurso.org/file/1Y6bumIfUBZJh1KrdUR97OIocbNawfuHz/nebula-drive-print-importacao.png" alt="Import from Google Drive" width="100%">
+<img src="img/nebula-drive/importacoes.webp" alt="Import from Google Drive" width="100%">
 
 - 🔌 **Connect one or more** Google Drive accounts, paste the folder link and click **Import**.
 - 🚀 **The server copies everything by itself**, without using your internet — you can even turn off your computer.
@@ -143,7 +143,7 @@ Your video folders become a streaming platform:
 
 ## ✨ 9. Artificial Intelligence assistant
 
-<img src="https://cdn.inglescurso.org/file/1maKH3VQdMtrOyb6gftQ7ankh91Gwc2J8/nebula-drive-print-ia.png" alt="AI assistant" width="100%">
+<img src="img/nebula-drive/assistente-ia.webp" alt="AI assistant" width="100%">
 
 - 🔎 **Find files by chatting:** *"Where is last month's report?"*
 - 📄 **Summarize documents** open on screen.
@@ -168,7 +168,7 @@ Your video folders become a streaming platform:
 
 ## 🛠️ 12. Admin panel
 
-<img src="https://cdn.inglescurso.org/file/1d8I6lBZN-QUL-fjcae0yhyC0WaMEmY28/nebula-drive-print-admin.png" alt="Administration" width="100%">
+<img src="img/nebula-drive/admin.webp" alt="Administration" width="100%">
 
 For whoever runs the system:
 

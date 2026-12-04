@@ -12,3 +12,6 @@ __pycache__/
 .pytest_cache/
 *.log
 *.out
+
+# backups locais do redesign visual
+_backup_visual_*/

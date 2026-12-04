@@ -1,180 +1,193 @@
 <div align="center">
 
-<img src="https://cdn.inglescurso.org/file/1eCvmMGofB-JGLwgWTcPmvDwuVnhZqEDn/nebula-ftp-logo.png" alt="Logo Nebula FTP" width="300px">
+<img src="assets/brand/banner-en.webp" alt="NebulaFTP — unlimited Telegram storage, free and open-source" width="100%">
 
-### **Unlimited space for your files, powered by Telegram**
+### **Store as many files as you want, without paying for storage.**
+Access via browser or as a disk on your computer.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Free](https://img.shields.io/badge/Price-Free-brightgreen.svg)](#)
-[![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg)](https://docker.com)
-[![Windows | Linux](https://img.shields.io/badge/Windows%20%7C%20Linux-OK-informational.svg)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
+[![Free](https://img.shields.io/badge/Price-Free-10B981?style=for-the-badge)](#-install-in-3-steps)
+[![Docker](https://img.shields.io/badge/Docker-Compose-0E131B?style=for-the-badge&logo=docker&logoColor=34D399)](#-install-in-3-steps)
+[![SFTP](https://img.shields.io/badge/SFTP-port%202222-0E131B?style=for-the-badge)](#-use-as-a-disk)
+[![Windows | Linux](https://img.shields.io/badge/Windows%20%7C%20Linux-OK-0E131B?style=for-the-badge)](docs/INSTALLATION-en.md)
 
-[🇧🇷 Português](README.md) | [🇺🇸 English](#)
+[🇧🇷 Português](README.md) · 🇺🇸 **English**
 
-**Store as many files as you want, without paying for space.** Access them from your browser or as a drive on your computer.
+[**🚀 Install**](#-install-in-3-steps) · [**🎬 Video tutorial**](#-video-tutorial) · [**💎 Nébula Drive**](#-want-more-meet-nébula-drive)
 
 </div>
 
 ---
 
-## 🎬 Video tutorial (Portuguese)
+## 🧭 How it works
 
-<p align="center"><a href="https://youtu.be/2jr48gSxMwg"><img src="https://img.youtube.com/vi/2jr48gSxMwg/maxresdefault.jpg" width="720"></a></p>
-<p align="center">▶️ Click the image to watch on YouTube</p>
+<p align="center">
+  <img src="assets/sims/flow-en.svg" alt="Simulation: computer, FileZilla, and rclone upload files to NebulaFTP, which stores them in a private Telegram channel" width="100%">
+</p>
 
-## 💡 What you get
-
-- ☁️ **Unlimited space** — your files are kept in a private Telegram channel. No storage fees. (Upload speed is limited, since this edition uses a single bot — see below.)
-- 💽 **Works like a drive on your PC** — shows up in Windows as a drive (`Z:`), without using your hard disk.
-- 🌐 **Access from anywhere** — use your browser to upload, download, rename and organize.
-- 🎬 **Watch and listen right away** — videos and music play in the browser, without downloading the whole file.
-- 🖼️ **Photos open right in the browser** — JPG, PNG, GIF, WebP, AVIF and BMP, along with the video and audio player.
-- 👨‍👩‍👧 **Multiple users** — each person has their own folder and sees only what is theirs.
-- 🛠️ **You're in charge** — create, edit and remove users from the panel.
-- 🔒 **Secure** — encrypted connection and protected passwords.
-- 🆓 **Free and open source** — install it in a few minutes on your computer or server.
-
-> ℹ️ This free edition uses **one Telegram bot**, so space is unlimited but upload speed
-> has a ceiling (about 10 MB/s). Need more? Check out [**Nébula Drive**](#-want-more-meet-nébula-drive).
+You upload via browser or an SFTP client. NebulaFTP **splits the file into 100 MB chunks**
+and stores each chunk in a **private Telegram channel** accessible only by your bot. The index (mapping file parts) stays on your server.
 
 ---
 
-## 📸 What it looks like
+## 💡 What you get
 
-<table>
-<tr>
-<td><img src="https://cdn.inglescurso.org/file/1CChiNQ6FJscwTyqkyAcDHwQWwA9r78Ak/nebula-ftp-print-arquivos.png" alt="Your files"></td>
-<td><img src="https://cdn.inglescurso.org/file/1VYubEs1IWrRWTNEjAcvk91Q0f7SLpgf-/nebula-ftp-print-player.png" alt="Video player"></td>
-</tr>
-<tr>
-<td align="center"><b>Your files</b> in the browser</td>
-<td align="center"><b>Watch</b> without downloading</td>
-</tr>
-<tr>
-<td><img src="https://cdn.inglescurso.org/file/1uD4GoCSTUHl3yIxpChv2GQLwlQjJECrm/nebula-ftp-print-usuarios.png" alt="Manage users"></td>
-<td><img src="https://cdn.inglescurso.org/file/1txk7IYoNrd36Ka9LURBa6Z8R_8ZSnkId/nebula-ftp-print-login.png" alt="Login screen"></td>
-</tr>
-<tr>
-<td align="center"><b>Manage</b> your users</td>
-<td align="center"><b>Everyone</b> with their own access</td>
-</tr>
-</table>
+- ☁️ **Unlimited space** — your files live in a private Telegram channel. No monthly storage fees.
+- 💽 **Works as a disk on your PC** — shows up on Windows as a drive (`Z:`), without using your local hard drive space.
+- 🌐 **Access from anywhere** — log in through the browser to upload, download, rename, and organize.
+- 🎬 **Watch and listen instantly** — videos and music play directly in the browser without downloading the entire file.
+- 🖼️ **Photos open directly in the browser** — JPG, PNG, GIF, WebP, AVIF, and BMP.
+- 👨‍👩‍👧 **Multiple users** — each person has their own folder and only sees what belongs to them.
+- 🛠️ **You are in command** — create, edit, and remove users easily from the panel.
+- 🔒 **Secure** — encrypted connections and protected passwords.
+- 🆓 **Free and open-source** — install in just a few minutes on your computer or server.
+
+> ℹ️ This free edition uses **a single Telegram bot**: storage is unlimited, but upload speed
+> has a ceiling (around 10 MB/s). Need more? Check out [**Nébula Drive**](#-want-more-meet-nébula-drive).
 
 ---
 
 ## 🚀 Install in 3 steps
 
-You'll need a Telegram account. The [📖 Telegram guide](docs/TELEGRAM_SETUP-en.md) shows how to create the bot and the channel, step by step.
+<p align="center">
+  <img src="assets/sims/install-en.svg" alt="Animated installation simulation: git clone, configure .env, docker compose up, and open panel on port 8082" width="100%">
+</p>
+
+You will need a Telegram account. The [📖 Telegram guide](docs/TELEGRAM_SETUP-en.md) shows how to create the bot and channel step by step.
 
 ```bash
-# 1) Download
+# 1) Clone
 git clone https://github.com/samucamg/NebulaFTP.git && cd NebulaFTP
 
-# 2) Fill in your Telegram details and the admin password
+# 2) Fill in Telegram credentials and admin password
 cp .env.example .env && nano .env
 
 # 3) Start
 docker compose up -d --build
 ```
 
-Done! Open `http://SERVER_IP:8082` in your browser and log in as admin.
+Done! Open `http://SERVER_IP:8082` in your browser and log in as administrator.
 
-📖 **Installing without Docker, Windows, using it as a `Z:` drive (RaiDrive) and every option:** [Installation guide](docs/INSTALLATION-en.md)
+📖 **Installation without Docker, on Windows, using disk `Z:` (RaiDrive), and all options:** [Installation guide](docs/INSTALLATION-en.md)
+
+---
+
+## 💽 Use as a disk
+
+<p align="center">
+  <img src="assets/sims/sftp-en.svg" alt="Animated simulation: SFTP connection on port 2222, uploading a file split into 100 MB chunks with Telegram upload confirmation" width="100%">
+</p>
+
+Any **SFTP** client works — FileZilla, WinSCP, RaiDrive, rclone, or the terminal:
+
+```bash
+sftp -P 2222 admin@SERVER_IP
+```
+
+---
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/painel.webp" alt="NebulaFTP panel: file list" width="100%">
+</p>
+
+<table>
+<tr>
+<td><img src="assets/screenshots/login.webp" alt="Login screen"></td>
+<td><img src="assets/screenshots/usuarios.webp" alt="Manage users"></td>
+</tr>
+<tr>
+<td align="center"><b>Each user</b> with their own access</td>
+<td align="center"><b>Manage</b> users</td>
+</tr>
+</table>
+
+---
+
+## 🎬 Video tutorial
+
+<p align="center"><a href="https://youtu.be/2jr48gSxMwg"><img src="https://img.youtube.com/vi/2jr48gSxMwg/maxresdefault.jpg" width="720" alt="NebulaFTP video tutorial on YouTube"></a></p>
+<p align="center">▶️ Click the image to watch on YouTube</p>
 
 ---
 
 ## 💎 Want more? Meet Nébula Drive
 
-<div align="center">
-<img src="https://cdn.inglescurso.org/file/1hNoblJw-DtPJSNEO-GfrPvwFWMUPBXsb/nebula-drive-print-filmes.png" alt="Nébula Drive — movie library" width="90%">
-</div>
+<p align="center">
+  <a href="https://github.com/samucamg/NebulaDrive"><img src="assets/brand/como-funciona.webp" alt="From server to Telegram cloud" width="100%"></a>
+</p>
 
-**Nébula Drive** is the full edition: it brings together your **personal cloud** (like Google Drive),
-your **movie and series streaming** (like Netflix), a **book reader that reads aloud**,
-a **music player** and an **online Office** to create and edit documents.
+**Nébula Drive** is the complete edition: combining your **personal cloud** (like Google Drive),
+your **movie & series streaming**, a **text-to-speech book reader**, a **music player**,
+an **online Office**, and **network drive access (WebDAV)** — powered by **multiple bots** for faster uploads.
 
 | | 🆓 Community | 💎 Nébula Drive |
 |---|:---:|:---:|
-| Unlimited space on Telegram | ✅ | ✅ |
-| Access as a drive on your computer | ✅ | ✅ PC, Mac, phone and TV |
-| Multiple users, each with their own folder | ✅ | ✅ + groups, quotas and access expiry |
-| Watch videos and play music in the browser | ✅ basic | ✅ Netflix-style |
-| Google Drive-style sharing (links with password and expiry) | ❌ | ✅ |
-| Libraries with covers, synopses and seasons | ❌ | ✅ |
+| Unlimited Telegram storage | ✅ | ✅ |
+| Computer disk access | ✅ | ✅ PC, Mac, mobile & TV |
+| Multiple users, each with their folder | ✅ | ✅ + groups, quotas & expiry |
+| Watch videos & listen to music in browser | ✅ basic | ✅ Netflix style |
+| Upload speed | 1 bot | ⚡ multiple bots |
+| Share like Google Drive (links with password & expiry) | ❌ | ✅ |
+| Libraries with posters, synopses & seasons | ❌ | ✅ |
 | "Continue watching" and "Continue reading" | ❌ | ✅ |
-| Mini dramas, music and video lessons, organized | ❌ | ✅ |
-| Book and comic reader with natural voice | ❌ | ✅ |
-| Create and edit Word, Excel and PowerPoint online | ❌ | ✅ |
+| Natural voice book & comic reader | ❌ | ✅ |
+| Create and edit Word, Excel & PowerPoint online | ❌ | ✅ |
 | Import folders from Google Drive | ❌ | ✅ |
-| Version history, trash and favorites | ❌ | ✅ |
+| Version history, trash & favorites | ❌ | ✅ |
 | Artificial Intelligence assistant | ❌ | ✅ |
 | Watch on Smart TV (Jellyfin, Kodi) | ❌ | ✅ |
-| App for phone and computer, dark theme | ❌ | ✅ |
 | Support | Community | Priority |
 
-<table>
-<tr>
-<td><img src="https://cdn.inglescurso.org/file/1oXFOiBdiWOut8Qmib4-SOVdolX6SB0h-/nebula-drive-print-serie.png" alt="Series"></td>
-<td><img src="https://cdn.inglescurso.org/file/1CsUvjgGvBGhGteDkVBHScDQsRD9epxD-/nebula-drive-print-leitor-voz.png" alt="Book and document reader"></td>
-<td><img src="https://cdn.inglescurso.org/file/1DEEiowlq5aUEd3wb6XFT4ezOvSuEZMzD/nebula-drive-print-compartilhar.png" alt="Sharing"></td>
-</tr>
-<tr>
-<td align="center">🎬 Series by season</td>
-<td align="center">📚 Books that read to you</td>
-<td align="center">🔗 Share with anyone</td>
-</tr>
-</table>
+<div align="center">
 
-👉 **[See everything Nébula Drive does, with screenshots of every screen](docs/NEBULA-DRIVE-en.md)**
+[![Meet Nébula Drive](https://img.shields.io/badge/%F0%9F%92%8E%20Meet%20N%C3%A9bula%20Drive-GitHub-10B981?style=for-the-badge)](https://github.com/samucamg/NebulaDrive)
+[![View plans](https://img.shields.io/badge/%F0%9F%9B%92%20Plans-tutoria.br5.com.br-0E131B?style=for-the-badge)](https://tutoria.br5.com.br/produtos/nebula-drive)
 
-📩 **Want Nébula Drive?** Contact me: samuel@inglescurso.com.br
+👉 [Everything Nébula Drive can do, with screenshots of every screen](docs/NEBULA-DRIVE-en.md)
+
+</div>
 
 ---
 
 ## ❓ Quick questions
 
-**Is it really free?** Yes. NebulaFTP Community is free and open source (MIT license).
+**Is it really free?** Yes. NebulaFTP Community is free and open-source (MIT license).
 
-**Is the space really unlimited?** Telegram doesn't charge for or limit space. This edition's limit is upload speed.
+**Is the storage truly unlimited?** Telegram does not charge or limit storage space. The limit in this edition is the upload speed.
 
-**Are my files public?** No. They are kept in a **private** channel that only your bot can access.
+**Are my files public?** No. They are stored in a **private** channel accessible only by your bot.
 
-**Do I need to keep my computer on?** The system must be running for you to reach your files. Installing it on a server (VPS) is ideal.
+**Do I need to leave my computer on?** The system needs to run continuously for you to access your files. The ideal setup is on a VPS server.
 
-**Can I lose my files?** Keep a copy of the database file: it's what knows where each file is.
+**Could I lose my files?** Keep a backup of the database file: it is what maps where each file part is stored.
+
 ---
 
 ## 🤝 Contributing
 
 Contributions are welcome! Open an [issue](https://github.com/samucamg/NebulaFTP/issues) or a
-[pull request](https://github.com/samucamg/NebulaFTP/pulls) — and ⭐ star the project!
-
----
+[pull request](https://github.com/samucamg/NebulaFTP/pulls) — and give the project a ⭐ star!
 
 ## 📜 License
 
-This project is licensed under the **MIT** license. See [LICENSE](LICENSE) for details.
-
----
+This project is licensed under the **MIT** License. See [LICENSE](LICENSE) for details.
 
 ## 💬 Support
 
 - 🐛 **Bugs and suggestions:** [GitHub Issues](https://github.com/samucamg/NebulaFTP/issues)
 - 💡 **Discussions:** [GitHub Discussions](https://github.com/samucamg/NebulaFTP/discussions)
-- 💎 **Nébula Drive / business inquiries:** samuel@inglescurso.com.br *(business only — no free support by e-mail)*
+- 💎 **Nébula Drive / commercial inquiries:** samuel@inglescurso.com.br *(commercial only — no free email support)*
 
----
-
-## 📊 Stats
+<div align="center">
 
 ![GitHub Stars](https://img.shields.io/github/stars/samucamg/NebulaFTP?style=social)
 ![GitHub Forks](https://img.shields.io/github/forks/samucamg/NebulaFTP?style=social)
 ![GitHub Issues](https://img.shields.io/github/issues/samucamg/NebulaFTP)
 
----
+<sub>The animations in this README are illustrative simulations. Telegram is a trademark of its respective owners; NebulaFTP is not affiliated with Telegram.</sub>
 
-<div align="center">
-
-**Made with ❤️ by [Samuel de Sousa Santos](https://github.com/samucamg)**
+**Made with 💚 by [Samuel de Sousa Santos](https://github.com/samucamg)**
 
 </div>

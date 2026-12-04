@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+
+<defs>
+  <radialGradient id="vignette" cx="50%" cy="35%" r="75%">
+    <stop offset="0%" stop-color="#064E3B" stop-opacity="0.16"/>
+    <stop offset="65%" stop-color="#06080D" stop-opacity="0.85"/>
+    <stop offset="100%" stop-color="#06080D" stop-opacity="1"/>
+  </radialGradient>
+  <filter id="emeraldGlow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+  </filter>
+  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="blur"/>
+    <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+  </filter>
+  <clipPath id="mainClip">
+    <rect x="24" y="24" width="912" height="492" rx="16"/>
+  </clipPath>
+</defs>
+
+
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  }
+  .ui-title {
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  }
+  @keyframes blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+  .cursor {
+    animation: blink 0.9s infinite;
+    fill: #34D399;
+  }
+  
+  @keyframes step1 { 0%, 2% { opacity: 0; } 5%, 85% { opacity: 1; } 90%, 100% { opacity: 0; } }
+  @keyframes step2 { 0%, 14% { opacity: 0; } 17%, 85% { opacity: 1; } 90%, 100% { opacity: 0; } }
+  @keyframes step3 { 0%, 30% { opacity: 0; } 33%, 85% { opacity: 1; } 90%, 100% { opacity: 0; } }
+  @keyframes step4 { 0%, 48% { opacity: 0; } 52%, 85% { opacity: 1; } 90%, 100% { opacity: 0; } }
+  @keyframes step5 { 0%, 68% { opacity: 0; } 72%, 85% { opacity: 1; } 90%, 100% { opacity: 0; } }
+
+  @keyframes pbar_sftp {
+    0%, 30% { width: 0px; }
+    45% { width: 140px; }
+    58% { width: 280px; }
+    68%, 85% { width: 340px; }
+    90%, 100% { width: 0px; }
+  }
+
+  .st1 { animation: step1 16s infinite; }
+  .st2 { animation: step2 16s infinite; }
+  .st3 { animation: step3 16s infinite; }
+  .st4 { animation: step4 16s infinite; }
+  .st5 { animation: step5 16s infinite; }
+  .pbar-sftp-fill { animation: pbar_sftp 16s infinite linear; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation: none !important;
+      opacity: 1 !important;
+      stroke-dashoffset: 0 !important;
+      width: inherit !important;
+    }
+    .cursor { display: none; }
+  }
+</style>
+
+<!-- Canvas background -->
+<rect width="960" height="540" fill="#06080D"/>
+<rect width="960" height="540" fill="url(#vignette)"/>
+
+<!-- App Window Frame -->
+<g clip-path="url(#mainClip)">
+  <rect x="24" y="24" width="912" height="492" fill="#0A0E15" stroke="#283242" stroke-width="1.5" rx="16"/>
+
+  <!-- Header Bar -->
+  <rect x="24" y="24" width="912" height="44" fill="#0E131B"/>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#283242" stroke-width="1"/>
+
+  <!-- Controls -->
+  <circle cx="52" cy="46" r="6.5" fill="#F87171"/>
+  <circle cx="73" cy="46" r="6.5" fill="#FBBF24"/>
+  <circle cx="94" cy="46" r="6.5" fill="#34D399"/>
+
+  <!-- Window Title -->
+  <text x="480" y="51" fill="#94A3B8" font-size="13" font-weight="500" text-anchor="middle" letter-spacing="0.4">sftp — admin@IP_DO_SERVIDOR:2222</text>
+
+  <!-- Body Content -->
+  
+  <g transform="translate(60, 90)">
+    <!-- Line 1: Connect -->
+    <g class="st1">
+      <text x="0" y="24" font-size="13.5">
+        <tspan fill="#34D399" font-weight="600">user@workstation</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8">~/Videos</tspan><tspan fill="#34D399" font-weight="600">$ </tspan>
+        <tspan fill="#F3F5F8">sftp -P 2222 admin@IP_DO_SERVIDOR</tspan>
+      </text>
+      <text x="0" y="48" fill="#94A3B8" font-size="12.5">Connected to IP_DO_SERVIDOR.</text>
+    </g>
+
+    <!-- Line 2: SFTP Prompt & Put -->
+    <g class="st2">
+      <text x="0" y="82" font-size="13.5">
+        <tspan fill="#38BDF8" font-weight="600">sftp&gt; </tspan>
+        <tspan fill="#F3F5F8">put filme.mkv</tspan>
+      </text>
+      <text x="0" y="104" fill="#94A3B8" font-size="12.5">Uploading filme.mkv to /filme.mkv (242.5 MB)</text>
+    </g>
+
+    <!-- Line 3: Progress Bar & Splitting -->
+    <g class="st3">
+      <g transform="translate(0, 118)">
+        <rect x="0" y="8" width="340" height="14" rx="4" fill="#1E293B"/>
+        <rect x="0" y="8" width="0" height="14" rx="4" fill="#34D399" class="pbar-sftp-fill"/>
+        <text x="355" y="20" fill="#34D399" font-size="12">242.5 MB  12.4MB/s  [ETA 00:00]</text>
+      </g>
+      <text x="0" y="156" fill="#FBBF24" font-size="12.5">Splitting into 100 MB chunks...</text>
+    </g>
+
+    <!-- Line 4: Telegram chunks transmission -->
+    <g class="st4">
+      <text x="16" y="184" fill="#64748B" font-size="12">[chunk_001.bin] 100.0 MB -> uploaded to Telegram channel</text>
+      <text x="16" y="206" fill="#64748B" font-size="12">[chunk_002.bin] 100.0 MB -> uploaded to Telegram channel</text>
+      <text x="16" y="228" fill="#64748B" font-size="12">[chunk_003.bin]  42.5 MB -> uploaded to Telegram channel</text>
+      <text x="0" y="260" fill="#34D399" font-size="13" font-weight="600">✓ Upload complete: filme.mkv (242.5 MB) indexed</text>
+    </g>
+
+    <!-- Line 5: ls command & verification -->
+    <g class="st5">
+      <text x="0" y="296" font-size="13.5">
+        <tspan fill="#38BDF8" font-weight="600">sftp&gt; </tspan>
+        <tspan fill="#F3F5F8">ls -lh</tspan>
+      </text>
+      <text x="0" y="322" fill="#94A3B8" font-size="12.5">-rw-r--r--   1 admin    users     242.5M  Dec 04 15:30  filme.mkv</text>
+
+      <text x="0" y="356" font-size="13.5">
+        <tspan fill="#38BDF8" font-weight="600">sftp&gt; </tspan>
+        <tspan class="cursor">█</tspan>
+      </text>
+    </g>
+  </g>
+
+</g>
+</svg>

@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+
+<defs>
+  <radialGradient id="vignette" cx="50%" cy="35%" r="75%">
+    <stop offset="0%" stop-color="#064E3B" stop-opacity="0.16"/>
+    <stop offset="65%" stop-color="#06080D" stop-opacity="0.85"/>
+    <stop offset="100%" stop-color="#06080D" stop-opacity="1"/>
+  </radialGradient>
+  <filter id="emeraldGlow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+  </filter>
+  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="blur"/>
+    <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+  </filter>
+  <clipPath id="mainClip">
+    <rect x="24" y="24" width="912" height="492" rx="16"/>
+  </clipPath>
+</defs>
+
+
+<style>
+  text {
+    font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  }
+  .ui-title {
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  }
+  @keyframes blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+  .cursor {
+    animation: blink 0.9s infinite;
+    fill: #34D399;
+  }
+  
+  @keyframes flow1 {
+    0% { transform: translateX(0px); opacity: 0; }
+    15% { opacity: 1; }
+    85% { opacity: 1; }
+    100% { transform: translateX(65px); opacity: 0; }
+  }
+  @keyframes flow2 {
+    0% { transform: translateX(0px); opacity: 0; }
+    15% { opacity: 1; }
+    85% { opacity: 1; }
+    100% { transform: translateX(65px); opacity: 0; }
+  }
+  @keyframes pulseNode {
+    0%, 100% { stroke: #283242; }
+    50% { stroke: #059669; }
+  }
+  .packet1 { animation: flow1 2s infinite ease-in-out; }
+  .packet2 { animation: flow2 2s infinite ease-in-out 0.6s; }
+  .node-active { animation: pulseNode 3s infinite; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation: none !important;
+      opacity: 1 !important;
+      stroke-dashoffset: 0 !important;
+      width: inherit !important;
+    }
+    .cursor { display: none; }
+  }
+</style>
+
+<!-- Canvas background -->
+<rect width="960" height="540" fill="#06080D"/>
+<rect width="960" height="540" fill="url(#vignette)"/>
+
+<!-- App Window Frame -->
+<g clip-path="url(#mainClip)">
+  <rect x="24" y="24" width="912" height="492" fill="#0A0E15" stroke="#283242" stroke-width="1.5" rx="16"/>
+
+  <!-- Header Bar -->
+  <rect x="24" y="24" width="912" height="44" fill="#0E131B"/>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#283242" stroke-width="1"/>
+
+  <!-- Controls -->
+  <circle cx="52" cy="46" r="6.5" fill="#F87171"/>
+  <circle cx="73" cy="46" r="6.5" fill="#FBBF24"/>
+  <circle cx="94" cy="46" r="6.5" fill="#34D399"/>
+
+  <!-- Window Title -->
+  <text x="480" y="51" fill="#94A3B8" font-size="13" font-weight="500" text-anchor="middle" letter-spacing="0.4">nebulaftp — arquitetura e fluxo de dados</text>
+
+  <!-- Body Content -->
+  
+  <g transform="translate(0, 80)">
+    <!-- CONNECTION LABELS (Acima das linhas, totalmente visíveis!) -->
+    <text x="324" y="24" fill="#38BDF8" font-size="11.5" font-weight="500" text-anchor="middle" class="ui-title">SFTP / Web (criptografado)</text>
+    <text x="636" y="24" fill="#34D399" font-size="11.5" font-weight="500" text-anchor="middle" class="ui-title">partes de 100 MB</text>
+
+    <!-- Connection Lines -->
+    <!-- Line 1: Box 1 (ends at x=288) to Box 2 (starts at x=360). Mid=324, Width=72 -->
+    <line x1="288" y1="135" x2="360" y2="135" stroke="#283242" stroke-width="3" stroke-dasharray="4,4"/>
+    <!-- Line 2: Box 2 (ends at x=600) to Box 3 (starts at x=672). Mid=636, Width=72 -->
+    <line x1="600" y1="135" x2="672" y2="135" stroke="#283242" stroke-width="3" stroke-dasharray="4,4"/>
+
+    <!-- Animated Data Packets -->
+    <g transform="translate(290, 126)"><g class="packet1">
+      <rect width="20" height="16" rx="3" fill="#38BDF8"/>
+      <text x="10" y="12" fill="#0C4A6E" font-size="9" font-weight="bold" text-anchor="middle">FILE</text>
+    </g></g>
+    <g transform="translate(602, 126)"><g class="packet2">
+      <rect width="20" height="16" rx="3" fill="#34D399"/>
+      <text x="10" y="12" fill="#064E3B" font-size="8" font-weight="bold" text-anchor="middle">PART</text>
+    </g></g>
+
+    <!-- BOX 1: SEU COMPUTADOR (x=48, w=240, h=250) -->
+    <g transform="translate(48, 40)">
+      <rect width="240" height="250" rx="12" fill="#0E131B" stroke="#283242" stroke-width="1.5"/>
+      <rect width="240" height="36" rx="12" fill="#141C28"/>
+      <rect y="24" width="240" height="12" fill="#141C28"/>
+      <line x1="0" y1="36" x2="240" y2="36" stroke="#283242" stroke-width="1"/>
+      <circle cx="20" cy="18" r="4.5" fill="#38BDF8"/>
+      <text x="32" y="22" fill="#E2E8F0" font-size="11" font-weight="600" class="ui-title">SEU COMPUTADOR</text>
+
+      <!-- Icon Monitor -->
+      <g transform="translate(83, 56)" stroke="#38BDF8" stroke-width="1.8" fill="none">
+        <rect x="0" y="0" width="74" height="48" rx="4"/>
+        <line x1="37" y1="48" x2="37" y2="60"/>
+        <line x1="22" y1="60" x2="52" y2="60"/>
+      </g>
+
+      <text x="120" y="150" fill="#F3F5F8" font-size="13" font-weight="600" text-anchor="middle" class="ui-title">Programas</text>
+      <text x="120" y="174" fill="#94A3B8" font-size="11" text-anchor="middle">FileZilla · rclone · Terminal</text>
+      <text x="120" y="196" fill="#64748B" font-size="10.5" text-anchor="middle">Windows / Linux / Mac</text>
+    </g>
+
+    <!-- BOX 2: SERVIDOR NEBULAFTP (x=360, w=240, h=250) -->
+    <g transform="translate(360, 40)">
+      <rect width="240" height="250" rx="12" fill="#0B161B" stroke="#059669" stroke-width="1.8" class="node-active"/>
+      <rect width="240" height="36" rx="12" fill="#064E3B"/>
+      <rect y="24" width="240" height="12" fill="#064E3B"/>
+      <line x1="0" y1="36" x2="240" y2="36" stroke="#059669" stroke-width="1"/>
+      <circle cx="20" cy="18" r="4.5" fill="#34D399"/>
+      <text x="32" y="22" fill="#ECFDF5" font-size="11" font-weight="600" class="ui-title">SERVIDOR NEBULAFTP</text>
+
+      <!-- Icon Server Rack -->
+      <g transform="translate(85, 54)" stroke="#34D399" stroke-width="1.8" fill="none">
+        <rect x="0" y="0" width="70" height="20" rx="3"/>
+        <circle cx="10" cy="10" r="2.5" fill="#34D399"/>
+        <line x1="45" y1="10" x2="60" y2="10"/>
+
+        <rect x="0" y="25" width="70" height="20" rx="3"/>
+        <circle cx="10" cy="35" r="2.5" fill="#34D399"/>
+        <line x1="45" y1="35" x2="60" y2="35"/>
+
+        <rect x="0" y="50" width="70" height="20" rx="3"/>
+        <circle cx="10" cy="60" r="2.5" fill="#34D399"/>
+        <line x1="45" y1="60" x2="60" y2="60"/>
+      </g>
+
+      <text x="120" y="150" fill="#34D399" font-size="12.5" font-weight="600" text-anchor="middle" class="ui-title">SFTP (2222) · Web (8082)</text>
+      <text x="120" y="174" fill="#94A3B8" font-size="11.5" text-anchor="middle">partes de 100 MB</text>
+      <text x="120" y="196" fill="#64748B" font-size="10.5" text-anchor="middle">1 bot do Telegram · Código aberto</text>
+    </g>
+
+    <!-- BOX 3: NUVEM DO TELEGRAM (x=672, w=240, h=250) -->
+    <g transform="translate(672, 40)">
+      <rect width="240" height="250" rx="12" fill="#0E131B" stroke="#283242" stroke-width="1.5"/>
+      <rect width="240" height="36" rx="12" fill="#141C28"/>
+      <rect y="24" width="240" height="12" fill="#141C28"/>
+      <line x1="0" y1="36" x2="240" y2="36" stroke="#283242" stroke-width="1"/>
+      <circle cx="20" cy="18" r="4.5" fill="#0284C7"/>
+      <text x="32" y="22" fill="#E2E8F0" font-size="11" font-weight="600" class="ui-title">NUVEM DO TELEGRAM</text>
+
+      <!-- Icon Cloud -->
+      <g transform="translate(90, 58)" fill="none" stroke="#38BDF8" stroke-width="2">
+        <path d="M12 36 C4 36 0 30 0 22 C0 15 5 10 12 10 C14 4 22 0 30 0 C40 0 47 6 49 14 C55 14 60 19 60 25 C60 31 55 36 48 36 Z"/>
+      </g>
+
+      <text x="120" y="150" fill="#F3F5F8" font-size="13" font-weight="600" text-anchor="middle" class="ui-title">Canal Privado</text>
+      <text x="120" y="174" fill="#38BDF8" font-size="11.5" font-weight="500" text-anchor="middle">Armazenamento ilimitado</text>
+      <text x="120" y="196" fill="#64748B" font-size="10.5" text-anchor="middle">Backup seguro</text>
+    </g>
+  </g>
+
+</g>
+</svg>
