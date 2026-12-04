@@ -1,9 +1,18 @@
 {% extends "base.html" %}
 {% block title %}Erro {{ status }}{% endblock %}
 {% block content %}
-<div class="card">
-  <h1>Erro {{ status }}</h1>
-  <p>{{ message }}</p>
-  <p><a class="btn secondary" href="/files">Voltar aos arquivos</a></p>
+<div class="win card" style="max-width: 520px;">
+  <div class="win-bar">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="ttl">status:<b>{{ status }}</b></span>
+  </div>
+  <div class="win-body">
+    <span class="err-code">HTTP {{ status }}</span>
+    <h1>Erro {{ status }}</h1>
+    <p class="muted">{{ message }}</p>
+    <p class="actions" style="margin-top: 20px;">
+      <a class="btn secondary" href="/files">Voltar aos arquivos</a>
+    </p>
+  </div>
 </div>
 {% endblock %}

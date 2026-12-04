@@ -1,41 +1,5 @@
 {% extends "base.html" %}
 {% block title %}Arquivos{% endblock %}
-{% block style %}
-.head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
-.head h1 { margin: 0; }
-.tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.tools details { position: relative; }
-.tools summary { list-style: none; }
-.tools summary::-webkit-details-marker { display: none; }
-.pop { position: absolute; right: 0; top: calc(100% + 8px); z-index: 5; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; box-shadow: var(--shadow); min-width: 300px; }
-.pop .row-form { flex-wrap: nowrap; }
-.pop input[type=text] { flex: 1; min-width: 0; }
-.pick { position: relative; cursor: pointer; }
-.pick input[type=file] { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
-.pick:focus-within { outline: 2px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset: 2px; }
-.hint { font-size: 13px; margin: 0 0 16px; }
-.name { display: flex; align-items: center; gap: 12px; min-width: 0; }
-.name a, .name span.t { color: var(--fg); text-decoration: none; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.name a:hover { color: var(--accent); }
-.ico { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: 0 0 auto; }
-.ico svg { width: 19px; height: 19px; fill: currentColor; }
-.ico.dir { background: #e8eaff; color: #4f46e5; } .ico.video { background: #ede7ff; color: #7c3aed; }
-.ico.audio { background: #dff7f2; color: #0f9d7a; } .ico.image { background: #ffe6ef; color: #d6336c; }
-.ico.doc { background: #e3f2ff; color: #1d6fd6; } .ico.file { background: var(--soft); color: var(--muted); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ico { background: var(--soft) !important; } }
-td.act { white-space: nowrap; text-align: right; }
-.iconbtn { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: var(--muted); text-decoration: none; }
-.iconbtn:hover { background: var(--active); color: var(--accent); }
-.iconbtn svg { width: 20px; height: 20px; fill: currentColor; }
-details.more { display: inline-block; position: relative; vertical-align: middle; }
-details.more summary { list-style: none; cursor: pointer; }
-details.more summary::-webkit-details-marker { display: none; }
-details.more .pop { min-width: 320px; text-align: left; }
-details.more .pop form { margin-bottom: 10px; }
-details.more .pop form:last-child { margin-bottom: 0; }
-.empty { text-align: center; padding: 48px 16px; }
-.empty svg { width: 56px; height: 56px; fill: var(--line); }
-{% endblock %}
 {% block content %}
 <div class="head">
   <h1>{{ crumbs[-1].name if crumbs|length > 1 else 'Meus arquivos' }}</h1>
@@ -71,7 +35,11 @@ details.more .pop form:last-child { margin-bottom: 0; }
 </nav>{% endif %}
 <p class="hint muted">Arquivos grandes são enviados em partes. Enquanto aparecer "enviando ao Telegram", baixar e reproduzir já funcionam, mas podem ser mais lentos.</p>
 
-<div class="card table-wrap">
+<div class="win card table-wrap">
+  <div class="win-bar">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="ttl">vfs:<b>{{ path or '/' }}</b> · {{ items|length }} item(ns)</span>
+  </div>
   {% if items %}
   <table>
     <thead>
