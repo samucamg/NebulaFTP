@@ -15,6 +15,8 @@ Access via browser or as a disk on your computer.
 
 [**🚀 Install**](#-install-in-3-steps) · [**🎬 Video tutorial**](#-video-tutorial) · [**💎 Nébula Drive**](#-want-more-meet-nébula-drive)
 
+[![▶ Live Interactive Simulator](https://img.shields.io/badge/▶_LIVE_INTERACTIVE_SIMULATOR-OPEN-10B981?style=for-the-badge)](https://samucamg.github.io/NebulaFTP/#simulador)
+
 </div>
 
 ---
