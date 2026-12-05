@@ -146,16 +146,18 @@
             </div>
             <div class="pane" id="player" role="tabpanel" hidden>
               <h3>Reproduza no navegador</h3>
-              <p>Escolha uma demonstração e use o controle do player.</p>
+              <p>A origem SFTP é simulada. As amostras de vídeo e áudio são reproduzidas localmente no navegador.</p>
               <div class="player">
-                <div class="screen">
-                  <div id="player-art">▶</div>
-                  <strong id="player-title">Vídeo de exemplo</strong
-                  ><small id="player-state">Pausado · demonstração</small>
-                </div>
+                <video id="demo-video" controls preload="metadata" poster="assets/brand/como-funciona.webp">
+                  <source src="assets/site/demo.mp4" type="video/mp4">
+                  Seu navegador não suporta vídeo.
+                </video>
+                <audio id="demo-audio" controls preload="metadata" hidden>
+                  <source src="assets/site/demo.mp3" type="audio/mpeg">
+                  Seu navegador não suporta áudio.
+                </audio>
                 <div class="player-controls">
-                  <button id="play" class="button primary">Reproduzir</button
-                  ><button class="button" id="track">Trocar para música</button>
+                  <button class="button" id="track">Trocar para música</button>
                 </div>
               </div>
             </div>

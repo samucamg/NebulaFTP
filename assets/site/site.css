@@ -320,24 +320,19 @@ strong {
   border-radius: 15px;
   overflow: hidden;
 }
-.screen {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  min-height: 190px;
-  background: linear-gradient(135deg, #101b31, #123a30);
-  color: #fff;
+.player video {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  background: #060912;
 }
-.screen strong {
-  color: #fff;
+.player audio {
+  width: min(100%, 480px);
+  margin: 22px auto;
 }
-.screen small {
-  color: #c3d8d1;
-}
-#player-art {
-  font-size: 40px;
-  color: #7becbd;
+.player video[hidden],
+.player audio[hidden] {
+  display: none;
 }
 .player-controls {
   padding: 14px;

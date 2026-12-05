@@ -66,28 +66,16 @@ upload.addEventListener("click", () => {
   }, 350);
 });
 
-const play = document.querySelector("#play");
+const video = document.querySelector("#demo-video");
+const audio = document.querySelector("#demo-audio");
 const track = document.querySelector("#track");
-let playing = false;
-let video = true;
-function updatePlayer() {
-  document.querySelector("#player-title").textContent = video
-    ? "Vídeo de exemplo"
-    : "Música de exemplo";
-  document.querySelector("#player-art").textContent = video ? "▶" : "♫";
-  document.querySelector("#player-state").textContent =
-    `${playing ? "Reproduzindo" : "Pausado"} · demonstração`;
-  play.textContent = playing ? "Pausar" : "Reproduzir";
-  track.textContent = video ? "Trocar para música" : "Trocar para vídeo";
-}
-play.addEventListener("click", () => {
-  playing = !playing;
-  updatePlayer();
-});
 track.addEventListener("click", () => {
-  video = !video;
-  playing = false;
-  updatePlayer();
+  video.pause();
+  audio.pause();
+  const showAudio = audio.hidden;
+  audio.hidden = !showAudio;
+  video.hidden = showAudio;
+  track.textContent = showAudio ? "Trocar para vídeo" : "Trocar para música";
 });
 
 const lightbox = document.querySelector("#lightbox");
