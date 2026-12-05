@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="obsidian">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="NebulaFTP é a sua nuvem grátis no Telegram, com SFTP e acesso pelo navegador."
+    />
+    <title>NebulaFTP — sua nuvem gratuita no Telegram</title>
+    <link rel="stylesheet" href="assets/site/site.css" />
+    <script src="assets/site/site.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <div class="wrap nav">
+        <a class="brand" href="#inicio">Nebula<span>FTP</span></a>
+        <div class="navlinks">
+          <a href="#simulador">Simulador</a><a href="#galeria">Galeria</a
+          ><a href="#comparativo">Comparativo</a>
+        </div>
+        <label for="theme">Tema</label
+        ><select id="theme">
+          <option value="obsidian">Órbita</option>
+          <option value="aurora">Aurora</option>
+          <option value="claro">Claro</option>
+        </select>
+      </div>
+    </nav>
+    <header id="inicio" class="hero">
+      <div class="wrap hero-content">
+        <p class="eyebrow">GRÁTIS · OPEN SOURCE · TELEGRAM</p>
+        <h1>Seus arquivos.<br /><em>Sua própria nuvem.</em></h1>
+        <p class="lead">
+          Use o Telegram como armazenamento, acesse seus arquivos pelo navegador
+          e conecte seu computador por SFTP.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="#simulador">Experimentar simulador</a
+          ><a class="button" href="https://github.com/samucamg/NebulaFTP"
+            >Ver no GitHub</a
+          >
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="wrap features">
+        <article>
+          <b>01</b>
+          <h2>Seu servidor</h2>
+          <p>Gerencie arquivos e usuários em um painel web.</p>
+        </article>
+        <article>
+          <b>02</b>
+          <h2>Seu disco Z:</h2>
+          <p>Conecte seu computador usando SFTP na porta 2222.</p>
+        </article>
+        <article>
+          <b>03</b>
+          <h2>Seu Telegram</h2>
+          <p>Um bot guarda as partes de cada arquivo em um canal privado.</p>
+        </article>
+      </section>
+      <section id="simulador" class="wrap">
+        <p class="eyebrow">EXPERIMENTE SEM INSTALAR</p>
+        <h2>Veja como funciona.</h2>
+        <p class="muted">
+          Uma demonstração interativa local dos recursos do NebulaFTP.
+        </p>
+        <div class="window">
+          <div class="bar">
+            <span class="dot red"></span><span class="dot yellow"></span
+            ><span class="dot green"></span
+            ><span class="bar-title">NebulaFTP · Simulador</span>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Simulador">
+            <button
+              class="tab"
+              role="tab"
+              aria-selected="true"
+              data-tab="conexao"
+            >
+              Disco SFTP</button
+            ><button
+              class="tab"
+              role="tab"
+              aria-selected="false"
+              data-tab="envio"
+            >
+              Envio ao Telegram</button
+            ><button
+              class="tab"
+              role="tab"
+              aria-selected="false"
+              data-tab="player"
+            >
+              Player básico
+            </button>
+          </div>
+          <div class="sim-body">
+            <div class="pane" id="conexao" role="tabpanel">
+              <div class="drive-icon">Z:</div>
+              <h3>Conecte seu disco</h3>
+              <p>
+                Um cliente SFTP, como RaiDrive, conecta o servidor ao seu
+                computador.
+              </p>
+              <div class="connection">
+                <span>Protocolo <strong>SFTP</strong></span
+                ><span>Porta <strong>2222</strong></span
+                ><span>Unidade <strong>Z:</strong></span>
+              </div>
+              <button class="button primary" id="connect">
+                Conectar unidade
+              </button>
+              <p class="status" id="connection-status" aria-live="polite">
+                Aguardando conexão simulada.
+              </p>
+            </div>
+            <div class="pane" id="envio" role="tabpanel" hidden>
+              <h3>Um arquivo, partes de 100 MB.</h3>
+              <p>
+                Escolha um exemplo e acompanhe o envio pelo único bot desta
+                edição.
+              </p>
+              <label for="filesize">Tamanho do arquivo</label
+              ><select id="filesize">
+                <option value="250">Vídeo · 250 MB</option>
+                <option value="100">Arquivo · 100 MB</option>
+                <option value="450">Vídeo · 450 MB</option></select
+              ><button class="button primary" id="upload">Simular envio</button>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="Envio simulado"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+              >
+                <span></span>
+              </div>
+              <p class="status" id="upload-status" aria-live="polite">
+                Pronto para enviar.
+              </p>
+              <div id="parts" class="parts"></div>
+            </div>
+            <div class="pane" id="player" role="tabpanel" hidden>
+              <h3>Reproduza no navegador</h3>
+              <p>Escolha uma demonstração e use o controle do player.</p>
+              <div class="player">
+                <div class="screen">
+                  <div id="player-art">▶</div>
+                  <strong id="player-title">Vídeo de exemplo</strong
+                  ><small id="player-state">Pausado · demonstração</small>
+                </div>
+                <div class="player-controls">
+                  <button id="play" class="button primary">Reproduzir</button
+                  ><button class="button" id="track">Trocar para música</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="galeria" class="wrap">
+        <p class="eyebrow">INTERFACE E FLUXOS</p>
+        <h2>Conheça por dentro.</h2>
+        <p class="muted">Clique em uma imagem para ampliar.</p>
+        <div class="gallery">
+          <button
+            data-image="assets/screenshots/painel.webp"
+            data-title="Painel de arquivos"
+          >
+            <img
+              src="assets/screenshots/painel.webp"
+              alt="Painel de arquivos"
+            /><span>Painel de arquivos ↗</span></button
+          ><button
+            data-image="assets/screenshots/player.webp"
+            data-title="Player no navegador"
+          >
+            <img
+              src="assets/screenshots/player.webp"
+              alt="Player no navegador"
+            /><span>Player no navegador ↗</span></button
+          ><button data-image="assets/sims/sftp.svg" data-title="Conexão SFTP">
+            <img
+              src="assets/sims/sftp.svg"
+              alt="Simulação da conexão SFTP"
+            /><span>Conexão SFTP ↗</span></button
+          ><button
+            data-image="assets/sims/flow.svg"
+            data-title="Arquivos no Telegram"
+          >
+            <img
+              src="assets/sims/flow.svg"
+              alt="Simulação do fluxo de arquivos"
+            /><span>Arquivos no Telegram ↗</span></button
+          ><button data-image="assets/sims/install.svg" data-title="Instalação">
+            <img
+              src="assets/sims/install.svg"
+              alt="Simulação da instalação"
+            /><span>Instalação ↗</span>
+          </button>
+        </div>
+      </section>
+      <section id="comparativo" class="wrap">
+        <p class="eyebrow">ESCOLHA A SUA EDIÇÃO</p>
+        <h2>Uma nuvem para cada necessidade.</h2>
+        <div class="compare">
+          <article>
+            <h3>NebulaFTP</h3>
+            <p class="muted">Grátis e open source</p>
+            <ul>
+              <li>SFTP e painel web</li>
+              <li>Envio com um bot</li>
+              <li>Player básico</li>
+            </ul>
+            <a class="button" href="https://github.com/samucamg/NebulaFTP"
+              >Conhecer NebulaFTP</a
+            >
+          </article>
+          <article class="featured">
+            <h3>Nébula Drive</h3>
+            <p class="muted">Edição comercial completa</p>
+            <ul>
+              <li>WebDAV e acesso como disco</li>
+              <li>Envio paralelo com vários bots</li>
+              <li>Filmes, leitor com voz e Office</li>
+            </ul>
+            <a
+              class="button primary"
+              href="https://samucamg.github.io/NebulaDrive/"
+              >Conhecer Nébula Drive</a
+            >
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>NebulaFTP · Grátis e open source</span
+      ><a href="https://github.com/samucamg/NebulaFTP">GitHub ↗</a>
+    </footer>
+    <dialog id="lightbox" aria-label="Imagem ampliada">
+      <div class="modal">
+        <button id="close" aria-label="Fechar">×</button
+        ><img
+          id="modal-image"
+          src="assets/screenshots/painel.webp"
+          alt="Painel de arquivos"
+        />
+        <p id="modal-title"></p>
+      </div>
+    </dialog>
+  </body>
+</html>
